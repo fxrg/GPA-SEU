@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">PMAU 4.00 Ledger</title>
+  <style>
+    .bg { fill: #09090B; }
+    .fg { fill: #FAFAFA; }
+    .accent { fill: #6366F1; }
+  </style>
+  <rect class="bg" width="256" height="256" rx="56"/>
+  <g transform="translate(24 24) scale(0.8125)">
+    <path class="accent" d="M32 152 L152 32 H212 L92 152 Z"/>
+    <path class="fg" d="M32 180 H152 V224 H32 Z M180 100 L224 56 V224 H180 Z"/>
+  </g>
+</svg>
